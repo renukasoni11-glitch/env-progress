@@ -1,0 +1,42 @@
+
+<style xmlns="http://purl.org/net/xbiblio/csl"
+       version="1.0"
+       class="in-text">
+
+  <info>
+    <title>Renuka Numeric Reference Style</title>
+    <id>http://www.zotero.org/styles/renuka-numeric-reference</id>
+    <link href="http://www.zotero.org/styles/renuka-numeric-reference" rel="self"/>
+    <author>
+      <name>Renuka Soni</name>
+    </author>
+    <category citation-format="numeric"/>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+  </info>
+
+  <citation>
+    <layout>
+      <text variable="citation-number" prefix="[" suffix="]"/>
+    </layout>
+  </citation>
+
+  <bibliography>
+    <layout suffix=".">
+      <names variable="author" delimiter=", ">
+        <name initialize-with="." and="text"/>
+      </names>
+      <text variable="title" prefix=". "/>
+      <text variable="container-title" form="short"
+            font-style="italic" prefix=". "/>
+      <date variable="issued" prefix=", ">
+        <date-part name="year" font-weight="bold"/>
+      </date>
+      <group prefix=", " delimiter=", ">
+        <text variable="volume" font-weight="bold"/>
+        <text variable="page"/>
+      </group>
+      <text variable="DOI" prefix=". DOI: "/>
+    </layout>
+  </bibliography>
+
+</style>
